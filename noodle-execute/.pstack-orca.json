@@ -1,9 +1,0 @@
-{
-  "package": "pstack-orca",
-  "version": "0.1.5",
-  "skill": "noodle-execute",
-  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
-  "files": {
-    "SKILL.md": "0d3c7e8448f3c9f0f650039e2c524398f2dee6278cc0a34a8b7ae049e37386cb"
-  }
-}

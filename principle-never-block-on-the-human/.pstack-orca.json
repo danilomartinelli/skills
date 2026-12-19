@@ -1,9 +1,0 @@
-{
-  "package": "pstack-orca",
-  "version": "0.1.5",
-  "skill": "principle-never-block-on-the-human",
-  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
-  "files": {
-    "SKILL.md": "42a512db3c06e6d73bdf0995618eb18f2a443023ef60eed2018ca689b1633aa1"
-  }
-}

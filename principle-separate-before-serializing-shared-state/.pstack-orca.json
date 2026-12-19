@@ -1,9 +1,0 @@
-{
-  "package": "pstack-orca",
-  "version": "0.1.5",
-  "skill": "principle-separate-before-serializing-shared-state",
-  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
-  "files": {
-    "SKILL.md": "bca0290a08e5fb806342033078e7a18faa3b99e4582f2631365c2f01c00d56d8"
-  }
-}

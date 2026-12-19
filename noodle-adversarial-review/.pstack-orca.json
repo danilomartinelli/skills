@@ -1,9 +1,0 @@
-{
-  "package": "pstack-orca",
-  "version": "0.1.5",
-  "skill": "noodle-adversarial-review",
-  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
-  "files": {
-    "SKILL.md": "616c90ec1cc2da8af608b01b2f96e003e8a776190186e1422ae93549af3316e3"
-  }
-}

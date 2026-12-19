@@ -1,9 +1,0 @@
-{
-  "package": "pstack-orca",
-  "version": "0.1.5",
-  "skill": "principle-migrate-callers-then-delete-legacy-apis",
-  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
-  "files": {
-    "SKILL.md": "9f3a03952c7b41cd405ea38de366ccf584d643e916d99a33047e39197ae7b840"
-  }
-}

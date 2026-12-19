@@ -1,9 +1,0 @@
-{
-  "package": "pstack-orca",
-  "version": "0.1.5",
-  "skill": "transcript-healthcheck",
-  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
-  "files": {
-    "SKILL.md": "6faa60e8915a0cc0b6ae1e0793a16e26668c481b2cc48e864128a68fbf0842a6"
-  }
-}
