@@ -1,6 +1,16 @@
 {
   "version": 1,
   "entries": {
+    "_mattpocock-skills": {
+      "source": "https://github.com/mattpocock/skills.git",
+      "tracked": true,
+      "branch": "main"
+    },
+    "_pbakaus-impeccable": {
+      "source": "https://github.com/pbakaus/impeccable.git",
+      "tracked": true,
+      "branch": "main"
+    },
     "skillshare": {
       "source": "github.com/runkids/skillshare/skills/skillshare",
       "type": "github-subdir",
@@ -32,6 +42,14 @@
         "scripts/run.sh": "sha256:e434ebdb7d3ae0b37c00ddc36687bc975da9e766b8cb863f9aed9a624ebbdfa9"
       }
     }
+  },
+  "audit_accepted": {
+    "_pbakaus-impeccable": [
+      "1fa41cade006fb4baa89b376107a1403a6ce8197edabef56380583018582260a",
+      "3b2baa4eb975fbbbb6e2e0ccd17e675d42c988a7e6ef7c3c10c171e67564a319",
+      "d60541bc86ea5bc436f2e5c55307a9e896a5b9a7f8de714f444e6533bc993ab2",
+      "e4896798caab60863d9bf74f559426245b32b477e0b138f23da6694cd9fec8ff"
+    ]
   },
   "source_baselines": [
     {

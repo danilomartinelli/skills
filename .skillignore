@@ -1,1 +1,5 @@
 # Patterns for skills to exclude from skillshare discovery (gitignore syntax).
+_pbakaus-impeccable/.trae-cn/skills/impeccable
+_pbakaus-impeccable/.veto/skills/impeccable
+_pbakaus-impeccable/cursor-plugin/skills/impeccable
+_pbakaus-impeccable/plugin/skills/impeccable
