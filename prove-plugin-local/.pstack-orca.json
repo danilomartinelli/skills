@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "prove-plugin-local",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "53f0428db513a5279d536ad3ee947ef61a1ee9c82545ec7310415b56c84bb89c"
+  }
+}

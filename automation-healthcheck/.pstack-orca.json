@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "automation-healthcheck",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "085b3222040fdc96c7cda4be9dc665b5652eae0c8f6e1589f5e7a7e561da0062"
+  }
+}

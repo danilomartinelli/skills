@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "noodle-skill-creator",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "640cb6f980fee8b891e9971e95185b0c8cca04f4a27ad4669f8b1534151bf3ba"
+  }
+}

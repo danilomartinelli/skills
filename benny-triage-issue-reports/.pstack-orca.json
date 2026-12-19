@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "benny-triage-issue-reports",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "0eff33790aa9d7530918c5e35b3db4e68b0fa1bd4825aa0c9ffaccf4bff3ef41"
+  }
+}

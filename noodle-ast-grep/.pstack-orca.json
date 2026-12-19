@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "noodle-ast-grep",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "dbeb295c63cc4eeda0be83351652d4b1584aa2def141e10d1b01495bf0bcf59f"
+  }
+}

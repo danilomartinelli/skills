@@ -1,0 +1,12 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "create-verification-skill",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "31d3036812ed826693a54e6e9b7a71401bd8308db4742a55837a8a618338fb5b",
+    "references/feature-map-example/README.md": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba",
+    "references/feature-map-example/create-note.md": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7",
+    "references/feature-map-example/search.md": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "wrap-api-as-plugin",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "3a21e877aa441d7715cc23b225d448116176b0cbe148b340992300df9476d206"
+  }
+}

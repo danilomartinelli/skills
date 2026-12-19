@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "noodle-debugging",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "4afbccaf49c42d82df9171c74b74543d66bbe28932c11f39749339a1c6bc325e"
+  }
+}

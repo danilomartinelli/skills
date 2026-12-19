@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "principle-make-operations-idempotent",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "637672f4bdf4db1ed22f1758146b3647adebed09611f5748e46961bb64cc3cc4"
+  }
+}

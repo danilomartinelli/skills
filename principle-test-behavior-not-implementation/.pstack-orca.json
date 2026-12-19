@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "principle-test-behavior-not-implementation",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "fd49b30e03dba28a44f67b9b37eabf36b409a146176db8dcc2a837d847b3051b"
+  }
+}

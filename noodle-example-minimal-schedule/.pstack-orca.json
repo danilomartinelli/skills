@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "noodle-example-minimal-schedule",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "93a14523f759d2988f9fd372abc9ea055d1a25c36b6c09bfeaf8afb27a5385f5"
+  }
+}

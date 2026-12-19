@@ -1,0 +1,11 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "show-me-your-work",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "f78c0a24cef90688d039a13f54d399cb3a33f28c5535fda726302009f61bf970",
+    "references/decision-log-template.tsv": "6779378006a2f5225e8c06deb84f1d913fb532041ebbb6e50d94600bfe3f4b76",
+    "scripts/log.sh": "a65a4bc5fb7cdeadbdb7b7ff1ca4682f4d9c42420942b2977cd17b46c4ac338e"
+  }
+}

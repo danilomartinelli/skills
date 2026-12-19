@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.5",
+  "skill": "publish-plugin",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.5",
+  "files": {
+    "SKILL.md": "8b4ff3a47a789ad53dbb7e9bfbf6497db82d6e3e7bd76119e95f9828b0541f8e"
+  }
+}
