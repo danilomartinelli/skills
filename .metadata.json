@@ -1,6 +1,11 @@
 {
   "version": 1,
   "entries": {
+    "_cloudflare-skills": {
+      "source": "https://github.com/cloudflare/skills.git",
+      "tracked": true,
+      "branch": "main"
+    },
     "_mattpocock-skills": {
       "source": "https://github.com/mattpocock/skills.git",
       "tracked": true,
@@ -8,6 +13,11 @@
     },
     "_pbakaus-impeccable": {
       "source": "https://github.com/pbakaus/impeccable.git",
+      "tracked": true,
+      "branch": "main"
+    },
+    "_vercel-labs-skills": {
+      "source": "https://github.com/vercel-labs/skills.git",
       "tracked": true,
       "branch": "main"
     },
