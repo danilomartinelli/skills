@@ -6,8 +6,8 @@
       "tracked": true,
       "branch": "main"
     },
-    "_mattpocock-skills": {
-      "source": "https://github.com/mattpocock/skills.git",
+    "_michael-denyer-pstack-claude": {
+      "source": "https://github.com/michael-denyer/pstack-claude.git",
       "tracked": true,
       "branch": "main"
     },
@@ -54,6 +54,24 @@
     }
   },
   "audit_accepted": {
+    "_michael-denyer-pstack-claude": [
+      "03a4cad476783c1e6c3aa498ef5ddd43e0c80313c0ac86b3bb51e77dcb50dfe6",
+      "12aff7e933c34d35d20be717e47df03737a47fafc610390114dfb122ab122605",
+      "153690099237451401eecf7884906b21e70147940d79e9a6286f315d4e7e5926",
+      "21b930f8c8ad92bd715a5bb9f1ac002015a2c4834376dd06cbec148948fef98f",
+      "2398785853d61b5d9c6391291b5c1ed8f8c12fb9cb8f535539113be60b8d0f07",
+      "2a0305cc21f8c3efd5fa5b8ff26be6458ca29fceaae3f7e68d56e13806b355b3",
+      "2ca365068719bb748609f426669a167165cea58ee92f9802c4b039239340cc9a",
+      "2eafe1d6c9ba85136c850a6fd5df8161dd5e84d3e88c76f493845e70d0ba5fcf",
+      "54c176bd7466c363c1fb2428d0c5ae6f8f9a18458c721a7eafd9531aeffd060f",
+      "7b5a8e542fe37c703b68119869279ed015708c613f7776f9469b3c7577cc03ff",
+      "8c215fa863194f9bedcd5d22de0cd0c328af0e9edfee1b370aa2dfb071dbe82d",
+      "994303f3874cda7ed959c164551a76e609048ddb9fba257c049e928bfad89cfe",
+      "a52989dd69e90a7bbbc5fa71ae700855ab10e4133f2293b96834e0dbfde8884a",
+      "c071acb5205bd025b27867642995b9d894322b650d11955ef47fbd053eb561f0",
+      "e9d4ffac50ad043004f250224a49611b9db7a4245b2fc99235622d7d0dcab25e",
+      "f36550c7e03dea27025170239954c1f3929a3a95a3a41b33df8fcdd2ff0067c8"
+    ],
     "_pbakaus-impeccable": [
       "1fa41cade006fb4baa89b376107a1403a6ce8197edabef56380583018582260a",
       "3b2baa4eb975fbbbb6e2e0ccd17e675d42c988a7e6ef7c3c10c171e67564a319",
