@@ -16,6 +16,11 @@
       "tracked": true,
       "branch": "main"
     },
+    "_vercel-labs-agent-browser": {
+      "source": "https://github.com/vercel-labs/agent-browser.git",
+      "tracked": true,
+      "branch": "main"
+    },
     "_vercel-labs-skills": {
       "source": "https://github.com/vercel-labs/skills.git",
       "tracked": true,
@@ -62,6 +67,9 @@
       "3b2baa4eb975fbbbb6e2e0ccd17e675d42c988a7e6ef7c3c10c171e67564a319",
       "d60541bc86ea5bc436f2e5c55307a9e896a5b9a7f8de714f444e6533bc993ab2",
       "e4896798caab60863d9bf74f559426245b32b477e0b138f23da6694cd9fec8ff"
+    ],
+    "_vercel-labs-agent-browser": [
+      "4def8f210efed6d72abd7213bd34df649d362378b2e1da627f4fc3eba4386531"
     ]
   },
   "source_baselines": [
