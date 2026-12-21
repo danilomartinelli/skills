@@ -6,11 +6,6 @@
       "tracked": true,
       "branch": "main"
     },
-    "_github-awesome-copilot": {
-      "source": "https://github.com/github/awesome-copilot.git",
-      "tracked": true,
-      "branch": "main"
-    },
     "_mattpocock-skills": {
       "source": "https://github.com/mattpocock/skills.git",
       "tracked": true,
@@ -59,27 +54,6 @@
     }
   },
   "audit_accepted": {
-    "_github-awesome-copilot": [
-      "005805beb6c77d8aa301df39471d6a4bb616ed849538f41c190b618935998d1e",
-      "24d7765a4146f77a90ef6f022a3b7658b367ab4f753f87554e8b73975fd5d38b",
-      "27d96b4a28160b4c5a3aad49346b63acf6280677730a65ba244df7d79309abda",
-      "2c8e9a5eeca466d31b3952e726456de926da07f1ce35e5c11983449e70995bb8",
-      "3313f59ab4a95aa7e1340f29a71435936a71ddfd92f366e5f754374f4d48aac4",
-      "586f62eb0439bb633153c85e02f5b391eab545986ec861dc944b4c1a652e38d9",
-      "59a9aed5ed51789853b763026e286778b3516b35193bc5b279e3677b7d0d2a38",
-      "69c70d00c88554c84c942787d96739f06713123352f1ceada9b45fc38e60c789",
-      "76a69ab3e5e3718cd6f64dc12a87db6c1056127a4d266022a0a9d5deeab6512b",
-      "8267a48910cf7a9c378bab2b70e212651344c19e519fe4a22f3d2459335a34de",
-      "a4d74f567f404582787fd33efdfd6fb4f813ba34045a5f899d9cd7f2c8edf9fb",
-      "a6e21ddeb4f98d54c9e73e059aba1fa780c3e18a2ad6d8d79a41aa94293ee340",
-      "ac15bbb13129d4bbaeb558e331ff899c1ff67d23472e3dd5799d50fd52a35146",
-      "b202c579181275f67d9d19dd31d98bc59941635453b85dc35016e27989ca9b44",
-      "bb1d604aa0b2c98ebd8bd6658110db4ea891c7d2c4e466f8359a8f9619a2f560",
-      "c6e0a51b06ee8a8aad32013b2140bfda884177cd4790c511c282c40e02291b16",
-      "e132e309580cfe5b6596f681fc69051673f768b92d2c79e8455acf59ed25e647",
-      "f3457d9d079a8d87615c22f0eb1063a1dd973cf2c3deb26ed0ff67900dc80f02",
-      "fd1f808f020799e35951be8b2d5466e04e2eb9ecc346aa6904b0663f46001d95"
-    ],
     "_pbakaus-impeccable": [
       "1fa41cade006fb4baa89b376107a1403a6ce8197edabef56380583018582260a",
       "3b2baa4eb975fbbbb6e2e0ccd17e675d42c988a7e6ef7c3c10c171e67564a319",
