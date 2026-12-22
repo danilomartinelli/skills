@@ -1,6 +1,11 @@
 {
   "version": 1,
   "entries": {
+    "_aflume-labs-product-demo-video": {
+      "source": "https://github.com/aflume-labs/product-demo-video.git",
+      "tracked": true,
+      "branch": "main"
+    },
     "_cloudflare-skills": {
       "source": "https://github.com/cloudflare/skills.git",
       "tracked": true,
