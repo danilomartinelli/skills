@@ -7,3 +7,15 @@ _vercel-labs-skills/.automations/pr-labeling/skills/pr-labeling
 _vercel-labs-skills/.automations/triage/skills/triage
 _vercel-labs-skills/.vc/automations/workflows/pr-labeling/skills/pr-labeling
 _vercel-labs-skills/.vc/automations/workflows/triage/skills/triage
+_elevenlabs-skills/agents
+_elevenlabs-skills/dubbing
+_elevenlabs-skills/migration
+_elevenlabs-skills/music
+_elevenlabs-skills/onboarding
+_elevenlabs-skills/realtime
+_elevenlabs-skills/setup-api-key
+_elevenlabs-skills/sound-effects
+_elevenlabs-skills/speech-engine
+_elevenlabs-skills/speech-to-text
+_elevenlabs-skills/voice-changer
+_elevenlabs-skills/voice-isolator

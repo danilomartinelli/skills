@@ -6,6 +6,11 @@
       "tracked": true,
       "branch": "main"
     },
+    "_elevenlabs-skills": {
+      "source": "https://github.com/elevenlabs/skills.git",
+      "tracked": true,
+      "branch": "main"
+    },
     "_michael-denyer-pstack-claude": {
       "source": "https://github.com/michael-denyer/pstack-claude.git",
       "tracked": true,
@@ -13,6 +18,11 @@
     },
     "_pbakaus-impeccable": {
       "source": "https://github.com/pbakaus/impeccable.git",
+      "tracked": true,
+      "branch": "main"
+    },
+    "_remotion-dev-skills": {
+      "source": "https://github.com/remotion-dev/skills.git",
       "tracked": true,
       "branch": "main"
     },
