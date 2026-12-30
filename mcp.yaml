@@ -1,0 +1,21 @@
+# MCP servers for every machine that syncs this repository. URLs and commands only:
+# reference credentials with {fromEnv: VARIABLE}, never as values.
+servers:
+  codegraph:
+    command: codegraph
+    args: [serve, --mcp]
+  context7:
+    url: https://mcp.context7.com/mcp
+  d_martinelli-account-cloudflare:
+    url: https://mcp.cloudflare.com/mcp
+  screenplay:
+    command: npx
+    args: [-y, agent-screenplay@0.1.7, mcp]
+  github:
+    url: https://api.githubcopilot.com/mcp/
+  linear:
+    url: https://mcp.linear.app/mcp
+  Coolify:
+    url: https://coolify.aflu.me/mcp
+  paper:
+    url: https://mcp.paper.design
