@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.7",
+  "skill": "noodle-example-multi-skill-schedule",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.7",
+  "files": {
+    "SKILL.md": "8e83d5a0cd521c7cbd879fb663bb08d478e6e12dacb91559e27fd72b7e155b87"
+  }
+}

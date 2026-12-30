@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.7",
+  "skill": "maintain-formal-verification-skill",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.7",
+  "files": {
+    "SKILL.md": "d99b2be7aa4d8e3dc8100524a2c8b336b98f43284a9843a6b9b57ceac1c0ed44"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.7",
+  "skill": "principle-laziness-protocol",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.7",
+  "files": {
+    "SKILL.md": "d8e095f992a387ff8d964dd799fdc8949d23bf1dfb4ff54de46cd5dbb8da46e6"
+  }
+}

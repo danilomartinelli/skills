@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.7",
+  "skill": "benny-reproduce-and-fix-issues",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.7",
+  "files": {
+    "SKILL.md": "26bd900448377c343226cfe5ea1db134083103a83a15fb8adf4438ab0c19538a"
+  }
+}

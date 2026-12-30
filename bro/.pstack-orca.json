@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.7",
+  "skill": "bro",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.7",
+  "files": {
+    "SKILL.md": "55fedc67d34355046484067b62438f73eb4ec8d7352c9c7865bb3e9da23b59be"
+  }
+}

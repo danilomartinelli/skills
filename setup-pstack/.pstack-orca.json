@@ -1,0 +1,10 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.7",
+  "skill": "setup-pstack",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.7",
+  "files": {
+    "model-defaults.json": "66fdd706e534bcbf22fc40c2c3a5adcf2d0438f8eabb31c66acdf2a816b08e7a",
+    "SKILL.md": "c70de4e90f005712c245b5a161e6ff92fd8f8cf5df7bca61aaee2517ddb3fcbd"
+  }
+}

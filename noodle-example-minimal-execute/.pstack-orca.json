@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.7",
+  "skill": "noodle-example-minimal-execute",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.7",
+  "files": {
+    "SKILL.md": "ea73f619257e885d00cb217685adcd293f32ee2b1b9e5fc7fc1d155b99d68de0"
+  }
+}

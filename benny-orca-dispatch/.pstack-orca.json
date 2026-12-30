@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.7",
+  "skill": "benny-orca-dispatch",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.7",
+  "files": {
+    "SKILL.md": "efd8e81a0ce3fb2d5925a212403b5f0c7172f5a348a030231d79222c45d79666"
+  }
+}

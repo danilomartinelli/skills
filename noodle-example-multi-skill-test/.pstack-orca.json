@@ -1,0 +1,9 @@
+{
+  "package": "pstack-orca",
+  "version": "0.1.7",
+  "skill": "noodle-example-multi-skill-test",
+  "library": "/Users/danilomartinelli/.pstack-orca/versions/0.1.7",
+  "files": {
+    "SKILL.md": "515909691624e7e7ed2a4967b02b666979d172a4eecb3751ec931adfb0d8286c"
+  }
+}
