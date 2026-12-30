@@ -22,7 +22,7 @@ Form a platform hypothesis: `web`, `ios`, `android`, or `adaptive` (one product 
 
 ## Step 3: Interview for product truth
 
-Ask with the AskUserQuestion tool and wait for the answer before continuing. Ask only about material gaps that the repository and request do not answer with strong evidence.
+Ask the user directly to clarify what you cannot infer. Ask only about material gaps that the repository and request do not answer with strong evidence.
 
 Use the structured question tool when available; otherwise ask and wait. Cap rounds at three focused questions, require at least one real answer or approval round before writing a new PRODUCT.md, and confirm inferences.
 
